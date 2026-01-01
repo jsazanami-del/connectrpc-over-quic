@@ -1,0 +1,13 @@
+# go workspace
+go.work
+go.sum
+
+# build artifacts
+build/
+dist/
+
+# test artifacts
+test/
+test_output/
+
+# coverage artifacts
