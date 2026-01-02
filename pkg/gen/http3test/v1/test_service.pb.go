@@ -24,9 +24,9 @@ var File_http3test_v1_test_service_proto protoreflect.FileDescriptor
 
 const file_http3test_v1_test_service_proto_rawDesc = "" +
 	"\n" +
-	"\x1fhttp3test/v1/test_service.proto\x12\fhttp3test.v1\x1a\x1bhttp3test/v1/test_api.proto2U\n" +
-	"\vTestService\x12F\n" +
-	"\aTestApi\x12\x1c.http3test.v1.TestApiRequest\x1a\x1d.http3test.v1.TestApiResponseB\xc5\x01\n" +
+	"\x1fhttp3test/v1/test_service.proto\x12\fhttp3test.v1\x1a\x1bhttp3test/v1/test_api.proto2W\n" +
+	"\vTestService\x12H\n" +
+	"\aTestApi\x12\x1c.http3test.v1.TestApiRequest\x1a\x1d.http3test.v1.TestApiResponse\"\x00B\xc5\x01\n" +
 	"\x10com.http3test.v1B\x10TestServiceProtoP\x01ZNgithub.com/jsazanami-del/connectrpc-over-quic/pkg/gen/http3test/v1;http3testv1\xa2\x02\x03HXX\xaa\x02\fHttp3test.V1\xca\x02\fHttp3test\\V1\xe2\x02\x18Http3test\\V1\\GPBMetadata\xea\x02\rHttp3test::V1b\x06proto3"
 
 var file_http3test_v1_test_service_proto_goTypes = []any{
